@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AFTERHOURS MARKET — independent midnight-inspired streetwear. Explore Collection 001.">
+<meta name="theme-color" content="#111111">
+<title>AFTERHOURS MARKET — Collection 001</title>
+<style>
+:root{--bg:#111;--panel:#1b1b1b;--cream:#eee9df;--muted:#aaa49a;--line:#333}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 22px}
+header{height:72px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.brand{font-size:18px;font-weight:900;letter-spacing:3px}.nav{display:flex;gap:24px;font-size:12px;letter-spacing:1.5px;color:var(--muted)}
+.hero{padding:88px 0 76px;min-height:440px;display:flex;flex-direction:column;justify-content:center}
+.kicker{font-size:11px;letter-spacing:3px;color:var(--muted)}h1{font-size:clamp(48px,10vw,104px);line-height:.9;letter-spacing:-5px;margin:22px 0;max-width:850px}
+.hero p{color:var(--muted);max-width:430px;line-height:1.7;font-size:14px}.cta{display:inline-block;border:1px solid var(--cream);padding:14px 22px;margin-top:18px;font-size:11px;letter-spacing:2px;font-weight:bold}
+.section{padding:54px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:26px}
+h2{font-size:28px;letter-spacing:-1px;margin:8px 0}.sub{color:var(--muted);font-size:12px;letter-spacing:1px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.product-art{height:300px;background:linear-gradient(145deg,#292929,#171717);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.product-art:before{content:"";width:155px;height:190px;background:linear-gradient(120deg,#333,#171717);clip-path:polygon(25% 0,40% 7%,60% 7%,75% 0,100% 20%,83% 39%,75% 30%,78% 100%,22% 100%,25% 30%,17% 39%,0 20%);filter:drop-shadow(0 15px 15px #000)}
+.product-art.cream:before{background:linear-gradient(120deg,#e4dfd4,#aaa397)}.product-art.hoodie:before{width:170px;height:205px;clip-path:polygon(22% 8%,35% 0,65% 0,78% 8%,100% 25%,83% 43%,75% 34%,78% 100%,22% 100%,25% 34%,17% 43%,0 25%)}
+.print{position:absolute;top:46%;font-size:9px;letter-spacing:2px;color:#eee;text-align:center;font-weight:bold}.cream .print{color:#292929}
+.product-info{display:flex;justify-content:space-between;gap:10px;padding:14px 0}.product-info strong{font-size:13px}.product-info span{font-size:12px;color:var(--muted)}
+.note{font-size:11px;color:var(--muted);line-height:1.6}.about{max-width:620px;font-size:20px;line-height:1.5;letter-spacing:-.4px}
+footer{padding:35px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:var(--muted);font-size:11px;letter-spacing:1px}
+@media(max-width:700px){.nav{gap:12px;font-size:10px}.hero{padding:68px 0 60px;min-height:390px}h1{letter-spacing:-3px}.grid{grid-template-columns:1fr;gap:24px}.product-art{height:330px}.section-head{align-items:start;flex-direction:column;gap:8px}footer{gap:16px;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="#">AFTERHOURS</a><nav class="nav"><a href="#collection">SHOP</a><a href="#about">ABOUT</a></nav></header>
+<main>
+<section class="hero">
+<div class="kicker">INDEPENDENT STREETWEAR · COLLECTION 001</div>
+<h1>MIDNIGHT<br>IS OUR TIME.</h1>
+<p>Quiet confidence. Everyday essentials. A collection inspired by the hours when the world slows down.</p>
+<a class="cta" href="#collection">EXPLORE COLLECTION 001</a>
+</section>
+<section class="section" id="collection">
+<div class="section-head"><div><div class="kicker">THE FIRST DROP</div><h2>Collection 001</h2></div><div class="sub">DESIGNED FOR AFTER DARK</div></div>
+<div class="grid">
+<article><div class="product-art"><div class="print">AFTERHOURS<br>001</div></div><div class="product-info"><strong>Midnight Logo Tee</strong><span>Concept · $28</span></div></article>
+<article><div class="product-art cream"><div class="print">QUIET<br>HOURS</div></div><div class="product-info"><strong>Quiet Hours Tee</strong><span>Concept · $28</span></div></article>
+<article><div class="product-art hoodie"><div class="print">AFTER<br>DARK</div></div><div class="product-info"><strong>After Dark Hoodie</strong><span>Concept · $58</span></div></article>
+</div>
+<p class="note">These are concept designs for the brand preview. Products are not yet available to purchase.</p>
+</section>
+<section class="section" id="about"><div class="kicker">OUR POINT OF VIEW</div><h2>Made for the in-between.</h2><p class="about">AFTERHOURS is a streetwear concept built around understated design, late-night energy and pieces made to feel timeless.</p></section>
+</main>
+<footer><span>© 2026 AFTERHOURS MARKET</span><span>COLLECTION 001 · COMING SOON</span></footer>
+</div>
+</body>
+</html>
